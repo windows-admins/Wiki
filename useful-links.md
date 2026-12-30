@@ -18,6 +18,7 @@ Before adding stuff to this, please keep in mind: These articles are here to not
 
 |Title|Author|Date Added|Description|
 |-|-|-|-|
+|[Windows Server 2016 End of Life (January 12, 2027) & ESU Reference](https://quorumproof.com/tools/windows-server-2016-end-of-life/)|[QuorumProof](https://quorumproof.com)|2026-12|Free reference for the January 12, 2027 Windows Server 2016 end-of-extended-support deadline, upgrade paths, core licensing, and ESU coverage.|
 |[Autopilot Deployment Doctor (beta scripts)](https://github.com/zakopenc/autopilot-deployment-doctor-beta)|[Abderrazak Elbouchikhi](https://zakitpro.com)|2026-10|Free read-only PowerShell tenant pre-check and device diagnostic for Autopilot and Device Preparation. Beta; test in non-production.|
 |[Win32 Deployment Doctor (beta scripts)](https://github.com/zakopenc/win32-deployment-doctor-beta)|[Abderrazak Elbouchikhi](https://zakitpro.com)|2026-10|Free read-only Win32 app tenant audit and IME log diagnostic. Beta; test in non-production.|
 |[Dealing With CVE-2023-24932, aka Remediating BlackLotus](https://ajf.one/blacklotus)|[Anthony Fontanez](https://ajf.one/me)|2025-05|A guide on remediating the BlackLotus vulnerability using Intune and ConfigMgr|
